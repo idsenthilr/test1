@@ -1,0 +1,5 @@
+click : click sound
+cheer: when they click yes(blue option) and it CAN happen
+cannot: when they click yes(blue option) but it CANNOT happen
+
+the rest are sound samples that can play at the background, you can decide which is more suitable but i can dictate in the next proof if it's too much work
